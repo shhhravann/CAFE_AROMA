@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Aroma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo">☕ Café Aroma</a>
+
+      <nav id="navLinks" class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#order">Order</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="loginBtn" class="btn ghost">Login</button>
+        <button id="signupBtn" class="btn outline">Sign Up</button>
+        <button id="menuToggle" class="hamburger" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <h1>Café Aroma — Feel the vibe, taste the aroma </h1>
+      <p>“Har sip mein kahani hai, har aroma mein yaad.
+Yahan coffee nahi, sukoon serve hota hai.”</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn">Explore Menu</a>
+        <a href="#order" class="btn outline">Order Online</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Menu</h2>
+        <p>Handpicked specials and all-time favourites</p>
+      </div>
+
+      <h3 class="subhead">Special Items</h3>
+      <div class="grid cards">
+        <!-- Special Latte -->
+        <article class="card special">
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=900&auto=format&fit=crop" alt="Latte" />
+          <div class="card-body">
+            <h4>Vanilla Latte <span class="badge">Special</span></h4>
+            <p>Silky, smooth & subtly sweet.</p>
+            <div class="price-row">
+              <span class="price">₹ 179</span>
+              <button class="btn sm add-btn" data-name="Vanilla Latte" data-price="179">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card special">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=900&auto=format&fit=crop" alt="Croissant" />
+          <div class="card-body">
+            <h4>Butter Croissant <span class="badge">Special</span></h4>
+            <p>Flaky layers, baked fresh daily.</p>
+            <div class="price-row">
+              <span class="price">₹ 129</span>
+              <button class="btn sm add-btn" data-name="Butter Croissant" data-price="129">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="subhead">All Items</h3>
+      <div class="grid cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=900&auto=format&fit=crop" alt="Espresso" />
+          <div class="card-body">
+            <h4>Espresso</h4>
+            <p>Rich & bold single shot.</p>
+            <div class="price-row">
+              <span class="price">₹ 119</span>
+              <button class="btn sm add-btn" data-name="Espresso" data-price="119">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=900&auto=format&fit=crop" alt="Cappuccino" />
+          <div class="card-body">
+            <h4>Cappuccino</h4>
+            <p>Foamy, balanced and comforting.</p>
+            <div class="price-row">
+              <span class="price">₹ 159</span>
+              <button class="btn sm add-btn" data-name="Cappuccino" data-price="159">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=900&auto=format&fit=crop" alt="Latte" />
+          <div class="card-body">
+            <h4>Latte</h4>
+            <p>Extra creamy, extra cozy.</p>
+            <div class="price-row">
+              <span class="price">₹ 169</span>
+              <button class="btn sm add-btn" data-name="Latte" data-price="169">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://imgs.search.brave.com/xx2V2BmJBK8m44tl97I0AV3yNBvE_PCK01jrHC9jo-I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ncmVh/dGN1cnJ5cmVjaXBl/cy5uZXQvd3AtY29u/dGVudC91cGxvYWRz/LzIwMTYvMDcvbWFz/YWxhZnJpZXMuanBn" alt="Snacks" />
+          <div class="card-body">
+            <h4>Masala Fries</h4>
+            <p>Crispy, spiced & shareable.</p>
+            <div class="price-row">
+              <span class="price">₹ 139</span>
+              <button class="btn sm add-btn" data-name="Masala Fries" data-price="139">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://imgs.search.brave.com/KHiLjSC2jJRKmbtojP3LExVKXa7SivpSNAUZdScCovI/rs:fit:860:0:0:0/g:ce/aHR0cDovL2dvb2R0/aGluZ3NiYWtpbmcu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDE5LzAyL0Jha2Vk/LUNob2NvbGF0ZS1U/YXJ0LTMtMS5qcGc" alt="Pastries" />
+          <div class="card-body">
+            <h4>Chocolate Tart</h4>
+            <p>Dark, decadent & delightful.</p>
+            <div class="price-row">
+              <span class="price">₹ 159</span>
+              <button class="btn sm add-btn" data-name="Chocolate Tart" data-price="159">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508737027454-e6454ef45afd?q=80&w=900&auto=format&fit=crop" alt="Sandwich" />
+          <div class="card-body">
+            <h4>Veg Sandwich</h4>
+            <p>Fresh veggies & cheese.</p>
+            <div class="price-row">
+              <span class="price">₹ 149</span>
+              <button class="btn sm add-btn" data-name="Veg Sandwich" data-price="149">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=900&auto=format&fit=crop" alt="Muffin" />
+          <div class="card-body">
+            <h4>Blueberry Muffin</h4>
+            <p>Soft, fruity & baked in-house.</p>
+            <div class="price-row">
+              <span class="price">₹ 129</span>
+              <button class="btn sm add-btn" data-name="Blueberry Muffin" data-price="129">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section alt">
+    <div class="container about">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+          Founded in 2010, Café Bliss is your neighbourhood spot for specialty coffee,
+          fresh bakes and slow mornings. We roast with care and serve with a smile —
+          because good coffee deserves a good day.
+        </p>
+        <ul class="ticklist">
+          <li>Freshly roasted beans</li>
+          <li>Daily baked pastries</li>
+          <li>Cozy work-friendly space</li>
+          <li>Vegan & gluten-free options</li>
+        </ul>
+      </div>
+      <div class="about-photo">
+        <img src="https://imgs.search.brave.com/GajeCUTE0vDgSvQkcKz_nPr1EK52b-i3Wn9TN2YZcM8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/ZGVzaWduY3Jvd2Qu/Y29tL2Jsb2cvMjAx/NS9EZWNlbWJlci9j/YWZlLXJlc3RhdXJh/bnQtbG9nb3MtMjAx/NS9Db2ZmZWVBUm9t/YV84Mjh4MzAwLmpw/Zw" alt="Cafe interior" />
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Contact Us</h2>
+        <p>We’d love to hear from you</p>
+      </div>
+      <form class="form" id="contactForm">
+        <div class="grid2">
+          <input type="text" id="cname" placeholder="Your Name" required />
+          <input type="email" id="cemail" placeholder="Email" required />
+        </div>
+        <textarea id="cmsg" rows="5" placeholder="Your Message"></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="order" class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Order Online</h2>
+        <p>Add items from the menu and checkout</p>
+      </div>
+
+      <div class="order-layout">
+        <div class="cart">
+          <h3>Your Cart</h3>
+          <ul id="cartItems" class="cart-list"></ul>
+          <div class="cart-foot">
+            <div class="cart-total">Total: ₹ <span id="cartTotal">0</span></div>
+            <div class="cart-actions">
+              <button id="clearCart" class="btn ghost sm">Clear</button>
+              <button id="checkoutBtn" class="btn sm">Checkout</button>
+            </div>
+          </div>
+        </div>
+
+        <form id="checkoutForm" class="form checkout">
+          <h3>Delivery Details</h3>
+          <input type="text" id="name" placeholder="Full Name" required />
+          <input type="tel" id="phone" placeholder="Phone" required />
+          <input type="text" id="address" placeholder="Address" required />
+          <button class="btn" type="submit">Place Order</button>
+          <p class="muted">Tip: Login for faster checkout.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div id="modalBackdrop" class="modal-backdrop" hidden></div>
+
+  <dialog id="loginModal" class="modal">
+    <form method="dialog" class="modal-box" id="loginForm">
+      <h3>Login</h3>
+      <input type="email" id="loginEmail" placeholder="Email" required />
+      <input type="password" id="loginPass" placeholder="Password" required />
+      <button class="btn" type="submit">Login</button>
+      <p class="muted">No account? <a href="#" id="toSignup">Create one</a></p>
+      <button class="close" value="close" aria-label="Close">✕</button>
+    </form>
+  </dialog>
+
+  <dialog id="signupModal" class="modal">
+    <form method="dialog" class="modal-box" id="signupForm">
+      <h3>Sign Up</h3>
+      <input type="text" id="signupName" placeholder="Full Name" required />
+      <input type="email" id="signupEmail" placeholder="Email" required />
+      <input type="password" id="signupPass" placeholder="Password" required />
+      <button class="btn" type="submit">Create Account</button>
+      <p class="muted">Already have an account? <a href="#" id="toLogin">Login</a></p>
+      <button class="close" value="close" aria-label="Close">✕</button>
+    </form>
+  </dialog>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" hidden></div>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <span id="greeting">Welcome, Guest</span>
+      <button id="logoutBtn" class="btn ghost sm" hidden>Logout</button>
+      <small>©️ 2025 Café Bliss. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
